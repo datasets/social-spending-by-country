@@ -1,0 +1,19 @@
+{
+  "retrieved": "2026-12-05",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "key": ".A.SOCX.PT_B1GQ.ES10+ES20+ES30+ES10_20._T.TP11+TP21+TP31+TP41+TP51+TP60+TP71+TP82+TP91+_T._Z",
+  "files": [
+    {
+      "name": "socx-aggregates.csv",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG/.A.SOCX.PT_B1GQ.ES10+ES20+ES30+ES10_20._T.TP11+TP21+TP31+TP41+TP51+TP60+TP71+TP82+TP91+_T._Z?dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+      "bytes": 18680652,
+      "sha256": "fe13acabbb8afa0262e3d27b471d33e8a0ad988db11cb6d6b125418a59bd19a5"
+    },
+    {
+      "name": "socx-structure.xml",
+      "url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.ELS.SPD/DSD_SOCX_AGG@DF_SOCX_AGG/latest?references=all",
+      "bytes": 1558540,
+      "sha256": "cd5694b411678efc33e07751ff870616fd9705275841cf5703b3fbe52309c36d"
+    }
+  ]
+}
