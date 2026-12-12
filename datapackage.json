@@ -554,7 +554,7 @@
     {
       "name": "social-spending-ranking",
       "title": "Austria, Finland and France spend almost a third of GDP on social programmes",
-      "description": "Public social spending as a percentage of GDP in each country's latest year (2024 for 24 of 42 countries, 2021 to 2023 for the rest). Austria spends 31.6%, Finland 31.4% and France 30.6% of GDP; Belgium, Germany and Italy about 28%; Mexico spends 10% and Peru 8%. The OECD average is 21%.",
+      "description": "Public social spending as a percentage of GDP in each country's latest year (2024 for 24 of 42 countries, 2021 to 2023 for the rest). Austria spends 31.6%, Finland 31.4% and France 30.6% of GDP; Belgium, Germany and Italy 28 to 29%; Mexico spends 10% and Peru 8%. The OECD average is 21%.",
       "resourceName": "latest",
       "specType": "plot",
       "spec": {
@@ -584,7 +584,7 @@
     },
     {
       "name": "oecd-spending-by-area",
-      "title": "Pensions take the biggest and fastest-growing share of social spending",
+      "title": "Pensions take the biggest share of social spending",
       "description": "OECD average public spending by area, as a percentage of GDP. Old age is the largest area and rose most: from 5.0% in 1980 to 7.7% in 2021. Health rose from 4.1% to 6.6%; family spending from 1.5% to 2.3%. Unemployment stays near 1%.",
       "resourceName": "oecd-average",
       "specType": "plot",
