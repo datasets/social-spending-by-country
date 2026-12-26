@@ -28,10 +28,6 @@
       "path": "https://sdmx.oecd.org/public/rest/dataflow/OECD.ELS.SPD/DSD_SOCX_AGG@DF_SOCX_AGG/latest"
     },
     {
-      "title": "OECD Data Explorer SDMX API (how the data were retrieved)",
-      "path": "https://sdmx.oecd.org/public/rest/"
-    },
-    {
       "title": "OECD, Social Expenditure Database (SOCX)",
       "path": "https://www.oecd.org/en/data/datasets/social-expenditure-database-socx.html"
     }

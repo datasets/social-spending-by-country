@@ -30,7 +30,7 @@ Where all nine areas and the public total are present, country rows agree within
 
 ## Source and licence
 
-Source: OECD, Social Expenditure Database (SOCX), Social expenditure aggregates (dataflow `OECD.ELS.SPD:DSD_SOCX_AGG@DF_SOCX_AGG`, version 1.0), retrieved on 2026-12-05 from the OECD Data Explorer API (`https://sdmx.oecd.org/public/rest/`). The request is filtered to percent of GDP, the four expenditure sources above, the total and the nine areas; unfiltered the dataflow is about 1 GB. See `archive/PROVENANCE.md`.
+Source: OECD, Social Expenditure Database (SOCX), Social expenditure aggregates (dataflow `OECD.ELS.SPD:DSD_SOCX_AGG@DF_SOCX_AGG`, version 1.0), retrieved on 2026-12-05 from the OECD Data Explorer API. The request is filtered to percent of GDP, the four expenditure sources above, the total and the nine areas; unfiltered the dataflow is about 1 GB. See `archive/PROVENANCE.md`.
 
 Please cite: OECD (2026), Social Expenditure Database (SOCX), https://www.oecd.org/en/data/datasets/social-expenditure-database-socx.html, retrieved via the OECD Data Explorer API (accessed on 5 December 2026). This is DataHub's tidy extract; it is not an official OECD product.
 
