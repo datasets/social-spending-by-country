@@ -2,12 +2,12 @@ Public spending on pensions, health, family support, unemployment and other soci
 
 ## What stands out
 
-- **Social spending has grown by about 47%.** The OECD average went from 14.4% of GDP in 1980 to 21.2% in 2024. It spiked to 23.3% in 2020, the Covid year, and has come back to about 21%.
+- **Social spending has grown by about 47% as a share of GDP.** The OECD average went from 14.4% of GDP in 1980 to 21.2% in 2024. It spiked to 23.3% in 2020, the Covid year, and has come back to about 21%.
 - **France is near the top.** It spends 30.6% of GDP, third behind Austria (31.6%) and Finland (31.4%), up from 20.3% in 1980. Belgium, Germany and Italy spend 28 to 29%; Denmark and Sweden about 26%.
-- **The United States is below the average, not far off it.** 19.8% in 2024, up from 12.9% in 1980. The middle country of the 42 spends 20.2%.
+- **The United States is a little below the average for public spending.** 19.8% in 2024, up from 12.9% in 1980. The middle country of the 42 spends 20.2%.
 - **The low end is far lower.** Mexico spends 10.0% (2023) and Peru 7.5% (2023). South Korea has gone from 4.2% in 2000 to 15.3% in 2024.
 - **Old age and health take the largest shares.** In the OECD average, old-age spending was 7.7% of GDP in 2021 (5.0% in 1980) and health 6.6% (4.1%). Family spending was 2.3% and unemployment 1.0%.
-- **Private spending adds to the public figure in a few countries.** Canada's voluntary private social spending was 5.1% of GDP in 2022, on top of 19.3% public.
+- **Private spending adds most in Switzerland, the United States and the Netherlands.** In the US, voluntary private social spending was 6.7% of GDP in 2022, the highest of any country, and mandatory private spending 5.2%, on top of 19.0% public. In 2021 mandatory private spending was 11.2% in Switzerland and 6.5% in the Netherlands. Canada's voluntary private spending was 5.1% in 2022.
 
 ## Data
 
